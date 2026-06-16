@@ -1,0 +1,6 @@
+{
+  "name": "Bio Links Builder",
+  "description": "An interactive, elegant, and fully-customizable Bio Links landing page builder with modern glassmorphism themes, custom animations, real-time preview, and instant standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

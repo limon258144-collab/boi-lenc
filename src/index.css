@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-space: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --animate-gradient-bg: gradientBG 15s ease infinite;
+  --animate-pulse-slow: pulseSlow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-glow: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes pulseSlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .7; transform: scale(1.05); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 10px rgba(99, 102, 241, 0.4), 0 0 20px rgba(99, 102, 241, 0.2); }
+  to { box-shadow: 0 0 20px rgba(99, 102, 241, 0.8), 0 0 40px rgba(99, 102, 241, 0.4); }
+}
+
+/* Custom styles for professional scrollbars & backgrounds */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.5);
+}
+
+/* Glassmorphism custom controls */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Specific animated theme background properties */
+.theme-animated-cosmic {
+  background: linear-gradient(-45deg, #1e1b4b, #311042, #0f172a, #1e293b);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+.theme-animated-aurora {
+  background: linear-gradient(-45deg, #050505, #111827, #022c22, #0f172a);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+.theme-animated-sunset {
+  background: linear-gradient(-45deg, #2e1065, #4c0519, #7c1212, #1e1b4b);
+  background-size: 400% 400%;
+  animation: gradientBG 14s ease infinite;
+}
+
+.theme-animated-cyber {
+  background: linear-gradient(-45deg, #09090b, #1e1b4b, #581c87, #020617);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+.theme-animated-light-gradient {
+  background: linear-gradient(-45deg, #f3f4f6, #fce7f3, #e0f2fe, #f5f3ff);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+.theme-animated-celaine {
+  background: linear-gradient(-45deg, #fff1f2, #fdf4f5, #f5f3ff, #fae8ff, #f3e8ff);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
